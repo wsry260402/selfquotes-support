@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="自洽 - 思想语录 iOS 用户支持。了解小组件设置、释义、语录备份、购买恢复，或联系 SELF Studio。">
+<title>自洽 · 用户支持 | SELF Studio</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper:#faf9f5; --ink:#202b29; --copy:#414d49; --muted:#586761;
+  --line:#d9ddd5; --accent:#226359; --mark:#b44d38; --mtn:#395c56;
+  --sun:#c4553b; --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}
+.wrap{width:min(100% - 100px,980px);margin:auto}
+a{color:var(--accent);text-underline-offset:.23em;text-decoration-thickness:1px}
+a:hover,summary:hover{color:var(--mark)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+h1,h2,h3,p{margin:0}
+header,nav,.brand,footer,.mail{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:1rem}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{gap:12px;color:var(--ink);text-decoration:none;line-height:1.25}
+.stamp{display:grid;place-items:center;border-radius:24%;width:47px;height:47px;background:#111;color:white;font-weight:500;font-size:16px}
+.wordmark{font-size:16px;letter-spacing:.09em;font-weight:600}
+.wordmark small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.13em;margin-top:3px}
+nav{gap:34px}
+nav a{display:block;text-decoration:none;position:relative;font-size:15px;line-height:44px;color:var(--muted)}
+nav a[aria-current]{color:var(--ink);font-weight:600}
+nav a[aria-current]:after{content:"";position:absolute;bottom:1px;left:calc(50% - 9px);width:18px;height:2px;background:var(--mark)}
+.hero{position:relative;padding:69px 0 62px;border-bottom:1px solid var(--line);isolation:isolate}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.45}
+h1{font-size:clamp(2.5rem,5vw,3.75rem);letter-spacing:.09em}
+.hero p{font-size:1.04rem;letter-spacing:.06em;color:var(--muted);margin-top:9px}
+.art{position:absolute;z-index:-1;right:0;top:50%;transform:translateY(-50%);width:50%;max-height:95%;color:var(--mtn);overflow:visible}
+.split{display:grid;grid-template-columns:31% minmax(0,1fr);gap:6%;padding:52px 0 68px}
+aside .pin{position:sticky;top:32px}
+h2{font-size:1.42rem;letter-spacing:.035em}
+aside h2{margin-bottom:13px}
+aside p{font-size:.94rem;color:var(--muted);margin-top:11px}
+.mail{gap:9px;color:var(--accent);font-size:1rem;letter-spacing:0;text-decoration:none;font-weight:550;padding:6px 0;line-height:1.5}
+.mail svg{width:20px;flex:none}
+.mail span{overflow-wrap:anywhere;min-width:0}
+.subtle{display:inline-block;margin-top:24px;font-size:.93rem}
+.group+.group,.policy section+section{margin-top:40px}
+.group h2{margin-bottom:9px}
+details{border-bottom:1px solid var(--line)}
+summary{position:relative;cursor:pointer;display:block;list-style:none;padding:17px 34px 17px 0;line-height:1.65;font-size:1.05rem;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary:before,summary:after{content:"";background:var(--accent);width:14px;height:1.5px;position:absolute;top:50%;right:4px}
+summary:after{transform:rotate(90deg)}
+details[open] summary{color:var(--accent)}
+details[open] summary:after{display:none}
+details p,.policy p{color:var(--copy);line-height:1.95}
+details p{padding-right:28px}
+details p:last-child{padding-bottom:21px}
+details p+p,.policy p+p{margin-top:10px}
+.toc{border-left:1px solid var(--line);margin:19px 0 24px;padding-left:18px;list-style:none}
+.toc a{display:block;font-size:.95rem;color:var(--muted);text-decoration:none;padding:5px 0}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.policy h2{margin-bottom:12px}
+.policy section{scroll-margin-top:22px}
+.policy .lead{font-family:var(--serif);font-weight:600;font-size:1.23rem;line-height:1.9;color:var(--ink);margin-bottom:32px}
+footer{border-top:1px solid var(--line);padding:22px 0 36px;font-size:.84rem;color:var(--muted);flex-wrap:wrap}
+footer a{color:inherit;text-decoration:none;line-height:2}
+footer div{display:flex;gap:22px}
+@media (max-width:960px){
+ .wrap{width:calc(100% - 72px)}
+ .split{grid-template-columns:270px minmax(0,1fr);gap:5%}
+ .hero{padding:50px 0}
+}
+@media (max-width:780px){
+ .wrap{width:calc(100% - 48px)}
+ header{padding:15px 0}
+ nav{gap:22px}
+ .hero{padding:40px 0}
+ .art{width:45%}
+ .split{display:block;padding:30px 0 48px}
+ aside{margin-bottom:32px;border-bottom:1px solid var(--line);padding-bottom:25px}
+ aside .pin{position:static}
+ aside h2{margin-bottom:3px}
+ aside p{margin-top:6px}
+ .subtle,.contents{display:none}
+ h2{font-size:1.31rem}
+ .policy .lead{font-size:1.15rem;margin-bottom:26px}
+ .group+.group,.policy section+section{margin-top:32px}
+ .group h2{margin-bottom:4px}
+ details p{padding-right:0}
+ summary{font-size:1rem;padding-block:16px}
+ footer{padding-top:18px}
+}
+@media (max-width:620px){
+ .hero{padding:30px 0 25px}
+ h1{font-size:clamp(1.75rem,8.5vw,2.5rem)}
+ .hero p{font-size:.86rem;letter-spacing:.02em;margin-top:18px}
+ .art{width:53%;right:-6px;top:41%;max-height:82%}
+ .brand{gap:8px}
+ .wordmark{font-size:14px}
+ .wordmark small{font-size:9px;letter-spacing:.09em}
+ .stamp{width:39px;height:39px;font-size:14px}
+ nav a{font-size:14px}
+ nav{gap:18px}
+ .mail{font-size:.99rem}
+ .split{padding-top:25px}
+ footer div{gap:14px}
+}
+@media (max-width:374px){
+ .wrap{width:calc(100% - 32px)}
+ .wordmark{display:none}
+ .hero p{font-size:.79rem}
+ .mail{font-size:.95rem}
+ footer{font-size:.78rem}
+}
+@media (prefers-color-scheme:dark){
+ :root{--paper:#141a19;--ink:#f1f0e9;--copy:#d7ded8;--muted:#b1c0ba;--line:#35403e;--accent:#a0d6c5;--mark:#f7997f;--mtn:#a5c8bf;--sun:#ed9476}
+ .stamp{outline:1px solid #424947}
+}
+@media print{
+ :root{--paper:white;--ink:black;--copy:black;--muted:#333}
+ .wrap{width:100%}
+ nav,aside.contents,.art,footer,.subtle,summary:before,summary:after{display:none}
+ .hero,.split{display:block;padding:1.5rem 0}
+ h2,summary{break-after:avoid}
+ details::details-content{content-visibility:visible;display:block}
+}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<a class="brand" href="index.html" aria-label="自洽 - 思想语录，用户支持"><span class="stamp">自洽</span><span class="wordmark">思想语录<small>SELF Studio</small></span></a>
+<nav aria-label="网站导航"><a href="index.html" aria-current="page">用户支持</a><a href="privacy.html">隐私政策</a></nav>
+</header>
+<main>
+<div class="hero"><svg class="art" viewBox="0 0 520 226" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mist" x2="0%" y2="100%"><stop offset="0%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity="0"/></linearGradient><linearGradient id="edge"><stop stop-color="white" stop-opacity="0"/><stop offset=".22" stop-color="white"/><stop offset=".84" stop-color="white"/><stop stop-color="white" offset="1" stop-opacity="0"/></linearGradient><mask id="fade"><rect width="520" height="226" fill="url(#edge)"/></mask></defs><circle cx="311" cy="64" r="29" style="fill:var(--sun)" opacity=".92"/><g mask="url(#fade)"><path fill="url(#mist)" opacity="0.21" d="M0,150 3,149 5,148 8,147 11,147 13,146 16,144 19,143 22,141 24,141 27,141 30,140 32,140 35,138 38,135 40,135 43,134 48,128 52,126 57,124 62,123 67,120 72,116 76,113 81,110 84,111 86,112 89,113 92,114 94,116 97,115 99,116 102,117 106,115 109,113 112,112 116,111 120,110 123,110 126,108 130,107 134,105 137,100 140,97 144,95 148,94 151,92 154,89 158,88 161,88 164,90 167,89 170,89 172,89 175,89 178,90 181,90 185,87 188,82 192,80 196,77 199,76 203,73 206,69 210,65 212,66 215,69 218,69 220,71 222,72 225,75 228,78 230,81 232,82 235,84 238,88 240,91 242,94 245,96 248,95 250,97 252,96 255,95 258,93 260,93 262,96 265,97 268,97 270,98 274,102 278,104 282,107 286,108 291,111 295,113 299,114 303,117 306,115 309,116 311,114 314,114 317,111 320,111 323,109 326,107 328,105 331,101 334,101 337,99 340,97 342,93 345,91 348,88 352,89 356,92 360,91 364,92 368,93 372,95 376,94 380,95 383,93 386,93 389,92 392,92 396,89 399,87 402,86 405,83 408,80 411,79 414,74 418,71 421,71 424,68 427,67 430,64 433,67 436,69 439,72 442,74 446,77 449,80 452,82 455,84 458,89 461,90 464,93 468,95 471,96 474,98 477,100 480,102 482,105 485,106 488,106 490,110 492,112 495,113 498,116 500,119 502,120 505,121 508,123 510,125 512,127 515,127 518,129 520,130 V183 H0 Z"/><path fill="url(#mist)" opacity="0.31" d="M0,164 4,165 7,165 10,162 14,158 18,157 21,156 24,154 28,151 31,148 34,148 36,147 39,146 42,147 44,146 47,145 50,144 53,144 56,144 58,141 61,141 64,141 66,140 69,139 72,137 75,136 78,134 82,128 85,122 88,119 92,114 95,110 98,108 101,110 103,112 106,116 108,118 111,120 114,120 116,122 119,124 122,127 124,127 127,126 130,128 132,129 135,129 138,131 140,133 143,134 146,134 149,134 151,132 154,134 157,135 159,134 162,135 167,130 171,127 176,122 180,117 185,114 190,115 194,113 199,111 204,110 208,111 212,110 217,109 222,106 226,103 230,100 235,96 238,99 240,100 242,101 245,105 248,108 250,110 252,111 255,113 258,112 260,113 263,116 266,117 268,118 271,120 273,120 276,120 279,121 281,121 284,123 286,124 289,126 292,127 294,127 297,129 300,127 304,125 308,124 311,122 314,123 318,122 322,119 325,119 328,117 332,115 336,116 339,116 342,114 346,111 350,108 353,106 356,104 359,101 362,97 366,94 369,93 372,91 375,89 378,87 381,88 383,89 386,91 388,90 391,93 394,93 396,94 399,96 402,99 404,101 407,104 410,108 413,108 416,108 418,110 421,111 424,112 426,114 429,115 432,116 435,116 438,115 440,116 443,118 448,115 452,111 457,108 462,106 466,105 471,104 475,102 480,100 482,100 485,100 488,100 490,101 492,104 495,105 498,107 500,107 502,108 505,108 508,110 510,112 512,114 515,114 518,115 520,116 V183 H0 Z"/><path fill="url(#mist)" opacity="0.5" d="M0,171 4,171 8,170 11,168 15,165 19,164 23,162 27,160 30,158 34,157 38,155 42,153 46,152 50,151 53,151 57,151 61,151 64,149 67,150 70,149 73,148 76,146 79,145 82,145 86,145 89,146 92,146 95,146 98,146 101,144 104,143 107,143 110,143 113,143 116,142 119,142 122,141 125,141 128,140 131,138 134,136 137,136 140,135 143,133 146,132 149,131 152,131 155,130 158,130 162,131 167,135 172,136 176,140 179,141 182,142 185,142 188,142 192,141 195,142 198,143 201,143 204,143 207,144 210,143 214,143 217,143 220,144 223,144 226,146 230,146 234,145 238,143 242,142 247,142 251,142 255,146 259,144 262,141 264,141 267,141 270,140 272,140 275,139 278,138 280,136 283,134 286,132 289,130 291,129 294,129 297,126 299,125 302,125 306,125 309,123 312,125 316,127 320,128 323,128 326,129 330,130 335,127 340,126 345,124 350,121 354,121 359,120 364,119 369,115 373,117 377,119 381,119 384,119 388,118 392,117 396,117 400,118 403,118 406,114 409,111 412,109 415,109 418,107 421,105 424,104 427,103 430,100 433,98 436,97 439,97 442,97 445,95 448,91 451,95 455,98 458,101 462,103 465,104 468,105 472,107 475,107 478,107 481,107 483,107 486,108 489,110 492,110 495,112 498,114 500,115 503,117 506,120 509,122 512,123 514,126 517,128 520,130 V183 H0 Z"/><path fill="url(#mist)" opacity="0.71" d="M0,170 4,168 7,166 11,165 14,163 18,161 21,159 25,158 28,158 32,156 36,155 39,155 43,153 46,152 50,152 53,151 57,150 61,148 66,145 70,143 74,141 79,139 83,138 88,136 92,136 95,138 97,140 100,140 102,140 105,141 108,141 110,141 113,141 116,141 118,142 121,143 124,143 126,143 129,142 131,142 134,142 138,143 142,145 145,148 149,151 153,153 156,155 160,157 164,159 169,159 174,160 178,160 183,161 188,163 192,166 197,167 202,170 206,170 209,169 213,169 216,169 220,170 224,170 227,170 231,169 235,169 238,168 242,169 246,169 249,170 253,171 256,171 260,170 263,169 266,169 269,167 272,167 275,166 278,166 281,165 284,165 286,165 289,166 292,167 294,167 296,167 299,166 302,165 304,165 306,164 309,164 312,163 314,162 316,163 319,162 322,161 324,161 327,159 331,157 334,156 337,155 341,153 344,153 347,151 350,150 354,147 357,147 360,146 364,144 367,143 370,142 374,142 377,140 381,141 385,141 389,141 393,141 397,141 402,139 406,137 410,135 415,132 419,129 424,127 428,126 433,124 438,125 443,124 448,124 452,122 457,122 462,121 467,122 470,120 474,118 477,117 480,117 484,115 487,112 490,111 494,110 497,107 500,105 503,105 507,104 510,101 513,100 517,99 520,96 V183 H0 Z"/><path fill="url(#mist)" opacity="0.95" d="M0,155 4,155 8,153 12,152 16,151 21,150 25,150 29,150 33,150 36,151 39,151 42,153 45,154 48,156 51,158 54,159 57,160 60,162 63,163 66,163 69,163 72,164 75,165 78,166 81,167 84,168 86,168 89,169 91,169 94,169 96,170 99,170 102,171 104,170 107,171 109,171 112,172 114,172 117,173 119,175 122,175 127,175 131,175 136,177 140,177 145,178 149,178 154,178 158,178 163,178 168,178 172,179 177,178 181,179 186,179 190,180 195,181 199,182 204,182 208,182 212,182 216,182 221,182 225,182 229,182 234,182 238,184 242,184 246,184 251,184 255,184 259,184 264,184 268,184 272,183 276,183 281,183 285,184 289,185 293,184 298,184 302,184 306,184 311,184 315,184 319,184 323,184 328,183 332,182 335,182 339,182 342,181 345,180 349,181 352,181 355,179 358,178 362,177 365,176 368,175 372,174 375,173 378,171 382,170 385,168 388,168 390,169 393,169 396,168 398,168 401,169 403,168 406,168 410,166 415,164 419,163 424,160 428,159 432,157 437,156 441,155 445,152 449,149 453,149 458,146 462,144 466,143 470,140 474,138 477,138 480,139 483,139 486,138 488,138 491,136 494,135 497,134 500,134 503,133 506,133 508,132 511,131 514,131 517,130 520,130 V183 H0 Z"/><path fill="currentColor" opacity=".52" d="M0 156Q55 156 95 172L158 176H0Z M520 134L478 144 457 147 421 159 394 161 364 170 330 176H520Z"/><g fill="currentColor" opacity=".82"><path d="M121 68q8 -1 12 4 3 -7 13 -9 -8 4 -12 12 -7 -6 -13 -7m29 -14q6 0 10 3 2 -5 9 -6 -6 3 -9 9 -6 -5 -10 -6m-45 1q4 -1 7 1 2 -4 8 -5 -6 3 -7 7 -5 -3 -8 -3"/><path d="M237 183q21 3 44 -1l-7 5h-30zM259 183l1 -22q-6 12 -13 19l11 -2z"/></g><path stroke="currentColor" opacity=".26" d="M23 181h155"/><path stroke="currentColor" opacity=".26" d="M108 184h90"/><path stroke="currentColor" opacity=".26" d="M302 181h180"/><path stroke="currentColor" opacity=".26" d="M324 187h90"/><path stroke="currentColor" opacity=".26" d="M225 189h58"/><path stroke="currentColor" opacity=".26" d="M244 192h29"/><path stroke="currentColor" opacity=".26" d="M262 195h17"/><path stroke="currentColor" opacity=".26" d="M292 201h58"/><path stroke="currentColor" opacity=".26" d="M158 196h51"/><path stroke="currentColor" opacity=".26" d="M112 191h37"/><path stroke="currentColor" opacity=".26" d="M364 193h120"/><path stroke="currentColor" opacity=".26" d="M245 204h31"/></g></svg><h1>用户支持</h1><p>读一句话，悟一层意，识一分自己。</p></div>
+<div class="split">
+<aside id="contact"><div class="pin"><h2>联系开发者</h2>
+<a class="mail" href="mailto:selfstudio.support@icloud.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>selfstudio.support@icloud.com</span></a>
+<p>来信请说明遇到的问题、操作步骤和使用的 App 及 iOS 版本。附图前请遮住私人信息，无需发送完整备份。</p>
+<a class="subtle" href="privacy.html">了解隐私政策 <span aria-hidden="true">↗</span></a></div></aside>
+<div class="questions">
+<section class="group"><h2>小组件与阅读</h2>
+<details><summary>怎样在桌面或锁屏上添加「自洽」？</summary><p>长按主屏幕空白处，点「编辑」→「添加小组件」，搜索「自洽」，选择尺寸后添加。长按已添加的小组件，点「编辑小组件」即可更换显示模式和样式方案。</p><p>要添加锁屏小组件，请解锁后长按锁屏，点「自定」→「锁定屏幕」，轻点时钟下方的区域，添加「自洽」的长方形小组件。</p></details>
+<details><summary>为什么小组件一直显示同一句话？</summary><p>长按小组件，点「编辑小组件」，检查「显示模式」。如果选择了「跟随 App」，请在自洽的「设置」中查看是否指定了语录。点「取消指定 · 恢复轮换」即可重新轮换。</p><p>如果开启了「只轮换收藏」，请至少收藏两条不同的语录。「语录共享」显示「未连接」时，点「重新连接」。轮换间隔可设为 5 分钟至 24 小时，实际刷新时间由 iOS 决定。</p></details>
+<details><summary>如何在桌面上手动换句？</summary><p>打开自洽的「设置」→「样式与字体 · 六套预览」，选中桌面正在使用的方案，开启「显示桌面换句按钮」。</p><p>选择随机轮换模式，并确保有至少两条可轮换的语录。点桌面小组件右下角的圆形箭头即可换句。锁屏小组件没有换句按钮。</p></details>
+<details><summary>怎样查看语录的现代释义？</summary><p>在桌面小组件里，轻点带有内置释义的精选语录，原文会切换为现代释义。再点一次即可返回。点「完整解意」可进入 App 阅读解读、记录感悟。</p><p>轻点自己添加的语录会打开 App 中的详情页。</p></details>
+</section>
+<section class="group"><h2>语录与备份</h2>
+<details><summary>换手机时，怎样带走语录和感悟？</summary><p>在旧手机的「设置」→「备份与恢复」中，点「导出完整备份」。将 JSON 文件保存到新手机可以访问的位置。在新手机打开同一页面，点「从 JSON 备份恢复」，选择文件，核对条数后点「恢复备份」。</p><p><strong>恢复会替换当前语录库。</strong>如果新手机已有语录，请先单独导出一份。桌面布局和 Pro 购买凭证不包含在备份中。</p></details>
+<details><summary>误恢复了旧备份，怎样找回原来的语录？</summary><p>打开「设置」→「备份与恢复」→「最近的恢复前备份」，按时间找到恢复前的那份数据。建议先将它另存到「文件」，确认无误后再恢复。这里最多列出最近 10 份。</p></details>
+<details><summary>别人能在小组件里看到我的感悟吗？</summary><p>小组件不会读取「我的释义」和个人感悟。你添加的语录正文可以显示在桌面和锁屏上，建议避免将私密信息写进语录正文。</p><p>完整备份包含个人笔记。向客服反馈问题时，请勿附上完整备份。</p></details>
+</section>
+<section class="group"><h2>购买与恢复</h2>
+<details><summary>自洽 Pro 会自动续费吗？</summary><p>自洽 Pro 是一次性购买，解锁四款艺术字体和多色排版，无需订阅。购买前可以预览和保存样式。阅读语录、查看释义、写感悟、收藏和备份均可免费使用。</p></details>
+<details><summary>已购买 Pro，换设备后如何恢复？</summary><p>请联网并使用购买时的 Apple 账户登录 App Store。打开自洽的「设置」→「自洽 Pro」，点「恢复购买」。如果 App 已解锁但桌面样式未更新，可在该页点「重新同步桌面权限」（如有），再等待系统刷新。</p><p>如需申请退款，请前往 <a href="https://reportaproblem.apple.com/">Apple 的问题报告网站</a>，选择对应的购买项目。退款由 Apple 处理。</p></details>
+</section>
+</div></div>
+</main>
+<footer><span>© 2026 SELF Studio</span><div><a href="privacy.html">隐私政策</a><a href="#top">回到顶部 ↑</a></div></footer>
+</div>
+</body>
+</html>
